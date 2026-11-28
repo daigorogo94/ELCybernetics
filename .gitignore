@@ -1,0 +1,11 @@
+.gradle/
+build/
+**/build/
+.idea/
+.vscode/
+*.iml
+*.log
+*.db
+*.sqlite*
+.env
+secrets.yml
