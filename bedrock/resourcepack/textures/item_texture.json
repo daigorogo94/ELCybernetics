@@ -1,0 +1,30 @@
+{
+  "resource_pack_name": "elcybernetics",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "elc_sandevistan": {
+      "textures": "textures/items/sandevistan"
+    },
+    "elc_mantis_blades": {
+      "textures": "textures/items/mantis_blades"
+    },
+    "elc_gorilla_arms": {
+      "textures": "textures/items/gorilla_arms"
+    },
+    "elc_kiroshi_eyes": {
+      "textures": "textures/items/kiroshi_eyes"
+    },
+    "elc_subdermal_armor": {
+      "textures": "textures/items/subdermal_armor"
+    },
+    "elc_syn_lungs": {
+      "textures": "textures/items/syn_lungs"
+    },
+    "elc_optical_camo": {
+      "textures": "textures/items/optical_camo"
+    },
+    "elc_berserk": {
+      "textures": "textures/items/berserk"
+    }
+  }
+}

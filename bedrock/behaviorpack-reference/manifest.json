@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "ELCybernetics Behavior Reference",
+    "description": "Solo BDS independiente; Geyser en Paper no ejecuta este pack",
+    "uuid": "b166cf76-3df4-4e69-909a-9950f43375a9",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "c1aec1f0-4dc6-4bd9-9f90-4f84b6a88423",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}

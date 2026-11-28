@@ -1,6 +1,0 @@
-name: ELCybernetics
-version: 0.1.0-SNAPSHOT
-main: net.entertainmentland.elcybernetics.ELCyberneticsPlugin
-api-version: '1.21.11'
-authors: [Entertainment LAND]
-description: Sistema de ciberimplantes
