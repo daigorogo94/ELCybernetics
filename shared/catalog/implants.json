@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "project": "ELCybernetics",
+  "target": {
+    "java": "1.21.11",
+    "bedrock": "1.21.x"
+  },
+  "currency": "BITS",
+  "implants": [
+    {
+      "id": "sandevistan",
+      "name": "Sandevistan",
+      "slot": "NEUROLOGICAL",
+      "rarity": "LEGENDARY",
+      "source_model": "boneupgrades_sandevistan",
+      "description": "Aumenta temporalmente la velocidad y los reflejos."
+    },
+    {
+      "id": "mantis_blades",
+      "name": "Mantis Blades",
+      "slot": "RIGHT_ARM",
+      "rarity": "LEGENDARY",
+      "source_model": "armupgrades_mantisblade_diamond",
+      "description": "Implantes ofensivos cuerpo a cuerpo."
+    },
+    {
+      "id": "gorilla_arms",
+      "name": "Gorilla Arms",
+      "slot": "RIGHT_ARM",
+      "rarity": "EPIC",
+      "source_model": "armupgrades_heavyknuckles",
+      "description": "Aumenta la potencia de los golpes."
+    },
+    {
+      "id": "kiroshi_eyes",
+      "name": "Kiroshi Optics",
+      "slot": "OPTICAL",
+      "rarity": "RARE",
+      "source_model": "basecyberware_cybereyes",
+      "description": "Mejora la percepción."
+    },
+    {
+      "id": "subdermal_armor",
+      "name": "Blindaje subdérmico",
+      "slot": "DERMAL",
+      "rarity": "EPIC",
+      "source_model": "basecyberware_linearframe",
+      "description": "Refuerzo defensivo."
+    },
+    {
+      "id": "syn_lungs",
+      "name": "Syn-Lungs",
+      "slot": "RESPIRATORY",
+      "rarity": "RARE",
+      "source_model": "bodypart_lungs",
+      "description": "Mejora la respiración."
+    },
+    {
+      "id": "optical_camo",
+      "name": "Camuflaje óptico",
+      "slot": "DERMAL",
+      "rarity": "LEGENDARY",
+      "source_model": "brainupgrades_iceprotocol",
+      "description": "Camuflaje temporal."
+    },
+    {
+      "id": "berserk",
+      "name": "Berserk",
+      "slot": "NEUROLOGICAL",
+      "rarity": "EPIC",
+      "source_model": "brainupgrades_berserk",
+      "description": "Estado temporal de combate potenciado."
+    }
+  ]
+}
